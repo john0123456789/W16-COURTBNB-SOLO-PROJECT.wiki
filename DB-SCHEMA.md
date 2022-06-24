@@ -12,7 +12,7 @@
 | createdAt          | timestamp | not null              |
 | updatedAt          | timestamp | not null              |
 
-# Spots
+# Courts
 
 | column name        | data type | details               |
 |--------------------|-----------|-----------------------|
@@ -35,14 +35,14 @@
 |--------------------|-----------|-----------------------|
 | id                 | integer   | not null, primary key |
 | userId             | integer   | not null, foreign key |
-| spotId             | integer   | not null, foreign key |
+| courtId            | integer   | not null, foreign key |
 | review             | varchar   | not null              |
 | rating             | integer   | not null              |
 | createdAt          | timestamp | not null              |
 | updatedAt          | timestamp | not null              |
 
 * **userId references Users table**
-* **spotId references Spots table**
+* **courtId references Courts table**
 
 # Bookings
 
@@ -50,23 +50,23 @@
 |--------------------|-----------|-----------------------|
 | id                 | integer   | not null, primary key |
 | userId             | integer   | not null, foreign key |
-| spotId             | integer   | not null, foreign key |
+| courtId            | integer   | not null, foreign key |
 | startDate          | datetime  | not null              |
 | endDate            | datetime  | not null              |
 | createdAt          | timestamp | not null              |
 | updatedAt          | timestamp | not null              |
 
 * **userId references Users table**
-* **spotId references Spots table**
+* **courtId references Courts table**
 
 # Images
 
 | column name        | data type | details               |
 |--------------------|-----------|-----------------------|
 | id                 | integer   | not null, primary key |
-| spotId             | integer   | not null, foreign key |
+| courtId            | integer   | not null, foreign key |
 | url                | integer   | not null              |
 | createdAt          | timestamp | not null              |
 | updatedAt          | timestamp | not null              |
 
-* **spotId references Spots table**
+* **courtId references Courts table**
