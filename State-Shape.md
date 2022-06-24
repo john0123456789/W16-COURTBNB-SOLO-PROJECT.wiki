@@ -18,7 +18,7 @@ store = {
         bookingId: {
             bookingData,
             user: {userData of user that booked}.
-            spot: {spotData for the booking}
+            court: {courttData for the booking}
         },
         optionalOrderedList: []
     }
