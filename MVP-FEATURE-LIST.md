@@ -5,8 +5,10 @@
 # 2. Spots
 * users can see spots on the home page
 * users can click on spots on the home page and get detailed information including reviews on said spot
+* logged in users can add, update, and delete spot listings
 
 # 3. Reviews
+* users can see reviews on a spot page
 * logged in users can write, edit, and delete reviews on spots
 * logged in users can also leave a rating between 1-5 when writing a review
 
