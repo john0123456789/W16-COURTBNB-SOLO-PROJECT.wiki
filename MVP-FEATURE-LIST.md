@@ -5,7 +5,7 @@
 # 2. Courts
 * users can see courts on the home page
 * users can click on courts on the home page and get detailed information including reviews on said spot
-* logged in users can add, update, and delete spot listings
+* logged in users can add, update, and delete court listings
 
 # 3. Reviews
 * users can see reviews on a court page
