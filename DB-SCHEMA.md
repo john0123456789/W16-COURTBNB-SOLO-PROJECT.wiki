@@ -18,12 +18,14 @@
 |--------------------|-----------|-----------------------|
 | id                 | integer   | not null, primary key |
 | userId             | integer   | not null, foreign key |
+| description        | varchar   | not null              |
 | address            | varchar   | not null              |
 | city               | varchar   | not null              |
 | state              | varchar   | not null              |
 | country            | varchar   | not null              |
 | name               | varchar   | not null              |
 | price              | decimal   | not null              |
+| image              | varchar   | not null              |
 | createdAt          | timestamp | not null              |
 | updatedAt          | timestamp | not null              |
 
@@ -42,31 +44,4 @@
 | updatedAt          | timestamp | not null              |
 
 * **userId references Users table**
-* **courtId references Courts table**
-
-# Bookings
-
-| column name        | data type | details               |
-|--------------------|-----------|-----------------------|
-| id                 | integer   | not null, primary key |
-| userId             | integer   | not null, foreign key |
-| courtId            | integer   | not null, foreign key |
-| startDate          | datetime  | not null              |
-| endDate            | datetime  | not null              |
-| createdAt          | timestamp | not null              |
-| updatedAt          | timestamp | not null              |
-
-* **userId references Users table**
-* **courtId references Courts table**
-
-# Images
-
-| column name        | data type | details               |
-|--------------------|-----------|-----------------------|
-| id                 | integer   | not null, primary key |
-| courtId            | integer   | not null, foreign key |
-| url                | integer   | not null              |
-| createdAt          | timestamp | not null              |
-| updatedAt          | timestamp | not null              |
-
 * **courtId references Courts table**
